@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazon vibrante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heart">
+    <p>Para el amor de mi vida:<br><br>
+    te amo tanto mi corazón hermoso, eres el amor de mi vida 🥺❤<br><br>
+    Si pudiera elegir un lugar<br>
+    seguro, sería a tu lado.<br>
+    Cuanto más tiempo estoy<br>
+    contigo más te amo.<br></p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+    setInterval(()=> {
+        confetti({
+            particleCount: 100,
+            spread: 60,
+            origin:{ x: 0.5, y:0.5}
+        });
+    }, 2000);
+</script>
+
+</body>
+</html>
